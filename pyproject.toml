@@ -1,6 +1,9 @@
 [project]
 name = "moz-apk-utils"
 version = "0.1.0"
-description = "Add your description here"
+description = "Helper scripts to interact with a Firefox APK"
 requires-python = ">=3.9"
 dependencies = []
+
+[project.scripts]
+moz-apk-utils = "main:main"
